@@ -1,0 +1,52 @@
+# VS Code
+
+.vscode/
+
+# Compiled executables / binaries
+
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object & intermediate files
+
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.lib
+*.lai
+
+# Debug & symbol files
+
+*.pdb
+*.dSYM/
+*.ilk
+*.dwo
+
+# Precompiled headers
+
+*.gch
+*.pch
+
+# Build / output directories
+
+build/
+bin/
+out/
+dist/
+
+# Temporary / cache / log files
+
+*.log
+*.tmp
+*.cache
+
+# OS-specific files
+
+.DS_Store
+Thumbs.db
